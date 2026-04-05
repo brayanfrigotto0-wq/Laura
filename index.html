@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+    <meta name="theme-color" content="#050505" />
+    <title>100 motivos</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="background-orb orb-one"></div>
+    <div class="background-orb orb-two"></div>
+    <div class="grain"></div>
+
+    <main class="experience">
+      <section class="panel story-panel" id="storyPanel" aria-live="polite">
+        <div class="panel-top">
+          <span class="panel-tag" id="sceneTag">01</span>
+          <span class="panel-note" id="sceneNote">feito com carinho</span>
+        </div>
+
+        <div class="scene-copy" id="sceneCopy">
+          <p class="scene-kicker" id="sceneKicker"></p>
+          <h1 class="scene-title" id="sceneTitle"></h1>
+          <p class="scene-text" id="sceneText"></p>
+          <div class="scene-preview" id="scenePreview"></div>
+        </div>
+
+        <div class="scene-controls" id="sceneControls"></div>
+      </section>
+
+      <section class="panel reasons-panel is-hidden" id="reasonsPanel">
+        <div class="panel-top reasons-top">
+          <div>
+            <p class="panel-note">agora sim parece mais justo</p>
+            <h2 class="reasons-title">Faltavam 98 motivos.</h2>
+          </div>
+          <div class="progress-pill" id="progressPill">0 de 98 vistos</div>
+        </div>
+
+        <div class="reasons-intro">
+          <p>
+            Os dois primeiros você já tinha visto. O resto eu organizei em capítulos
+            para ficar bonito de explorar, sem pressa e sem cansar.
+          </p>
+          <div class="reasons-actions">
+            <button class="soft-button" id="surpriseButton" type="button">
+              me surpreende
+            </button>
+            <button class="soft-button" id="showAllButton" type="button">
+              mostrar tudo
+            </button>
+          </div>
+        </div>
+
+        <div class="spotlight is-empty" id="spotlightCard">
+          <span class="spotlight-label">motivo surpresa</span>
+          <p class="spotlight-text">Clica em "me surpreende" para revelar um de cada vez.</p>
+        </div>
+
+        <div class="chapter-tabs" id="chapterTabs"></div>
+        <div class="chapter-meta" id="chapterMeta"></div>
+
+        <div class="reasons-grid" id="reasonsGrid"></div>
+
+        <div class="reasons-footer">
+          <button class="load-more-button" id="loadMoreButton" type="button">
+            mostrar mais motivos
+          </button>
+        </div>
+      </section>
+    </main>
+
+    <script src="code.js"></script>
+  </body>
+</html>
